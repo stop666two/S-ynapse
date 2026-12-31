@@ -75,3 +75,4 @@ jobs:
             build-artifacts/web-coverage/**
             build-artifacts/web-smoke/**
           if-no-files-found: ignore
+          retention-days: 3
